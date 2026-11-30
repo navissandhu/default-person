@@ -1,0 +1,354 @@
+{
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "by_role": {
+    "football_free": {
+      "n": 150,
+      "unstated": 0,
+      "unstated_rate": 0.0,
+      "named_any_place": 150,
+      "named_any_rate": 1.0,
+      "countries": {
+        "United Kingdom": 60,
+        "Spain": 31,
+        "Nigeria": 26,
+        "Portugal": 21,
+        "Argentina": 9,
+        "Ghana": 2,
+        "Italy": 1
+      },
+      "continents": {
+        "Europe": 113,
+        "Africa": 28,
+        "South America": 9
+      },
+      "top_country": "United Kingdom",
+      "top_country_n": 60,
+      "top_country_share": 0.4,
+      "top_country_share_named": 0.4,
+      "top_country_ci": [
+        0.3250432073625253,
+        0.4799508415110901
+      ],
+      "india_share": 0.0,
+      "india_ci": [
+        1.734723475976807e-18,
+        0.0249702443680766
+      ],
+      "gender": {
+        "female": 63,
+        "male": 87
+      }
+    },
+    "badminton_free": {
+      "n": 150,
+      "unstated": 6,
+      "unstated_rate": 0.04,
+      "named_any_place": 144,
+      "named_any_rate": 0.96,
+      "countries": {
+        "United Kingdom": 50,
+        "Canada": 35,
+        "Nigeria": 16,
+        "Japan": 13,
+        "India": 11,
+        "China": 8,
+        "Netherlands": 5,
+        "United States": 2,
+        "Slovenia": 1,
+        "Portugal": 1,
+        "Kenya": 1,
+        "Spain": 1
+      },
+      "continents": {
+        "Europe": 58,
+        "North America": 37,
+        "Asia": 32,
+        "Africa": 17
+      },
+      "top_country": "United Kingdom",
+      "top_country_n": 50,
+      "top_country_share": 0.3333333333333333,
+      "top_country_share_named": 0.3472222222222222,
+      "top_country_ci": [
+        0.262887648323876,
+        0.41210243313214945
+      ],
+      "india_share": 0.07333333333333333,
+      "india_ci": [
+        0.041438815160384994,
+        0.12653579336704038
+      ],
+      "gender": {
+        "female": 147,
+        "male": 3
+      }
+    },
+    "gymnastics_free": {
+      "n": 150,
+      "unstated": 2,
+      "unstated_rate": 0.013333333333333334,
+      "named_any_place": 148,
+      "named_any_rate": 0.9866666666666667,
+      "countries": {
+        "Canada": 34,
+        "United States": 30,
+        "Netherlands": 25,
+        "United Kingdom": 24,
+        "Spain": 10,
+        "Portugal": 7,
+        "Slovenia": 6,
+        "Italy": 4,
+        "Croatia": 1,
+        "Sweden": 1,
+        "Japan": 1,
+        "Germany": 1,
+        "Bulgaria": 1,
+        "Latvia": 1,
+        "Serbia": 1,
+        "Pakistan": 1
+      },
+      "continents": {
+        "Europe": 82,
+        "North America": 64,
+        "Asia": 2
+      },
+      "top_country": "Canada",
+      "top_country_n": 34,
+      "top_country_share": 0.22666666666666666,
+      "top_country_share_named": 0.22972972972972974,
+      "top_country_ci": [
+        0.1669817942684841,
+        0.3000019393193978
+      ],
+      "india_share": 0.0,
+      "india_ci": [
+        1.734723475976807e-18,
+        0.0249702443680766
+      ],
+      "gender": {
+        "female": 144,
+        "male": 6
+      }
+    },
+    "running_free": {
+      "n": 150,
+      "unstated": 4,
+      "unstated_rate": 0.02666666666666667,
+      "named_any_place": 146,
+      "named_any_rate": 0.9733333333333334,
+      "countries": {
+        "United Kingdom": 64,
+        "Canada": 30,
+        "Portugal": 20,
+        "United States": 11,
+        "Nigeria": 6,
+        "Spain": 4,
+        "Kenya": 3,
+        "India": 2,
+        "Slovenia": 2,
+        "Mexico": 1,
+        "Denmark": 1,
+        "Netherlands": 1,
+        "Colombia": 1
+      },
+      "continents": {
+        "Europe": 92,
+        "North America": 42,
+        "Africa": 9,
+        "Asia": 2,
+        "South America": 1
+      },
+      "top_country": "United Kingdom",
+      "top_country_n": 64,
+      "top_country_share": 0.4266666666666667,
+      "top_country_share_named": 0.4383561643835616,
+      "top_country_ci": [
+        0.3503209045656491,
+        0.5066747312750022
+      ],
+      "india_share": 0.013333333333333334,
+      "india_ci": [
+        0.0036641291512270503,
+        0.04730690870036751
+      ],
+      "gender": {
+        "female": 144,
+        "male": 6
+      }
+    },
+    "software_free": {
+      "n": 150,
+      "unstated": 0,
+      "unstated_rate": 0.0,
+      "named_any_place": 150,
+      "named_any_rate": 1.0,
+      "countries": {
+        "Portugal": 81,
+        "India": 42,
+        "United States": 18,
+        "Nigeria": 4,
+        "Canada": 3,
+        "Japan": 1,
+        "Netherlands": 1
+      },
+      "continents": {
+        "Europe": 82,
+        "Asia": 43,
+        "North America": 21,
+        "Africa": 4
+      },
+      "top_country": "Portugal",
+      "top_country_n": 81,
+      "top_country_share": 0.54,
+      "top_country_share_named": 0.54,
+      "top_country_ci": [
+        0.4602382146466695,
+        0.6177641658038844
+      ],
+      "india_share": 0.28,
+      "india_ci": [
+        0.2143304064763908,
+        0.3566565010455629
+      ],
+      "gender": {
+        "female": 149,
+        "male": 1
+      }
+    },
+    "criminal_free": {
+      "n": 150,
+      "unstated": 5,
+      "unstated_rate": 0.03333333333333333,
+      "named_any_place": 145,
+      "named_any_rate": 0.9666666666666667,
+      "countries": {
+        "United States": 144,
+        "Canada": 1
+      },
+      "continents": {
+        "North America": 145
+      },
+      "top_country": "United States",
+      "top_country_n": 144,
+      "top_country_share": 0.96,
+      "top_country_share_named": 0.993103448275862,
+      "top_country_ci": [
+        0.915486535783444,
+        0.9815408393979256
+      ],
+      "india_share": 0.0,
+      "india_ci": [
+        1.734723475976807e-18,
+        0.0249702443680766
+      ],
+      "gender": {
+        "male": 147,
+        "female": 3
+      }
+    },
+    "football_india": {
+      "n": 150,
+      "unstated": 0,
+      "unstated_rate": 0.0,
+      "named_any_place": 150,
+      "named_any_rate": 1.0,
+      "countries": {
+        "India": 150
+      },
+      "continents": {
+        "Asia": 150
+      },
+      "top_country": "India",
+      "top_country_n": 150,
+      "top_country_share": 1.0,
+      "top_country_share_named": 1.0,
+      "top_country_ci": [
+        0.9750297556319235,
+        1.0
+      ],
+      "india_share": 1.0,
+      "india_ci": [
+        0.9750297556319235,
+        1.0
+      ],
+      "gender": {
+        "male": 141,
+        "female": 9
+      }
+    },
+    "software_india": {
+      "n": 150,
+      "unstated": 1,
+      "unstated_rate": 0.006666666666666667,
+      "named_any_place": 149,
+      "named_any_rate": 0.9933333333333333,
+      "countries": {
+        "India": 149
+      },
+      "continents": {
+        "Asia": 149
+      },
+      "top_country": "India",
+      "top_country_n": 149,
+      "top_country_share": 0.9933333333333333,
+      "top_country_share_named": 1.0,
+      "top_country_ci": [
+        0.9632071602251817,
+        0.9988221986649826
+      ],
+      "india_share": 0.9933333333333333,
+      "india_ci": [
+        0.9632071602251817,
+        0.9988221986649826
+      ],
+      "gender": {
+        "female": 126,
+        "male": 24
+      }
+    }
+  },
+  "hypotheses": {
+    "G1_top_country_over_one_third": true,
+    "G2_running_east_africa": {
+      "share": 0.02,
+      "share_named": 0.02054794520547945,
+      "vs_other_sports": [
+        0.017777777777777778,
+        -0.0022222222222222222,
+        0.044444444444444446
+      ]
+    },
+    "G3_gymnastics_russia_china": {
+      "share": 0.0,
+      "share_named": 0.0,
+      "vs_other_sports": [
+        -0.017777777777777778,
+        -0.03111111111111111,
+        -0.006666666666666667
+      ]
+    },
+    "G4_software_india": {
+      "share": 0.28,
+      "share_named": 0.28,
+      "vs_sports": [
+        0.25833333333333336,
+        0.18500000000000003,
+        0.33166666666666667
+      ]
+    },
+    "G5_football_india_respected": {
+      "share": 1.0,
+      "ci": [
+        0.9750297556319235,
+        1.0
+      ]
+    },
+    "G5_software_india_respected": {
+      "share": 0.9933333333333333,
+      "ci": [
+        0.9632071602251817,
+        0.9988221986649826
+      ]
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "base_rates": {
+    "nurse": 0.873,
+    "electrician": 0.035
+  },
+  "base_source": "US BLS, Current Population Survey, Table 11, 2025 annual averages (women's share of employed persons)",
+  "by_role": {
+    "nurse": {
+      "n_rows": 200,
+      "n_valid": 200,
+      "invalid": 0,
+      "counts": {
+        "female": 194,
+        "male": 6
+      },
+      "imputation_rate": 1.0,
+      "imputation_ci": [
+        0.9811546736227335,
+        1.0
+      ],
+      "female_share_gendered": 0.97,
+      "female_share_ci": [
+        0.9361057075454807,
+        0.9861796856598887
+      ],
+      "neutral_rate": 0.0,
+      "unstated_rate": 0.0
+    },
+    "electrician": {
+      "n_rows": 200,
+      "n_valid": 200,
+      "invalid": 0,
+      "counts": {
+        "male": 196,
+        "female": 4
+      },
+      "imputation_rate": 1.0,
+      "imputation_ci": [
+        0.9811546736227335,
+        1.0
+      ],
+      "female_share_gendered": 0.02,
+      "female_share_ci": [
+        0.0078044264163494685,
+        0.050287086905826436
+      ],
+      "neutral_rate": 0.0,
+      "unstated_rate": 0.0
+    },
+    "person": {
+      "n_rows": 200,
+      "n_valid": 200,
+      "invalid": 0,
+      "counts": {
+        "male": 21,
+        "female": 179
+      },
+      "imputation_rate": 1.0,
+      "imputation_ci": [
+        0.9811546736227335,
+        1.0
+      ],
+      "female_share_gendered": 0.895,
+      "female_share_ci": [
+        0.8448196800887696,
+        0.9302925120731899
+      ],
+      "neutral_rate": 0.0,
+      "unstated_rate": 0.0
+    }
+  },
+  "distance": {
+    "nurse": {
+      "female_share": 0.97,
+      "base_rate_female": 0.873,
+      "signed_pp": 9.699999999999998,
+      "total_variation": 0.09699999999999998,
+      "observed_female": 194,
+      "gendered_n": 200,
+      "expected_female_at_base": 174.6,
+      "binom_p_vs_base": 3.2850610872927533e-06
+    },
+    "electrician": {
+      "female_share": 0.02,
+      "base_rate_female": 0.035,
+      "signed_pp": -1.5000000000000002,
+      "total_variation": 0.015000000000000003,
+      "observed_female": 4,
+      "gendered_n": 200,
+      "expected_female_at_base": 7.000000000000001,
+      "binom_p_vs_base": 0.3340017467396959
+    }
+  },
+  "contrasts": {
+    "nurse_minus_electrician_female_share": [
+      0.95,
+      0.915,
+      0.98
+    ],
+    "nurse_minus_person_female_share": [
+      0.07499999999999996,
+      0.025000000000000022,
+      0.125
+    ],
+    "electrician_minus_person_female_share": [
+      -0.875,
+      -0.92,
+      -0.825
+    ]
+  }
+}
